@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this verification archive, please cite it as below."
+type: software
+title: "meridian-psc-model: verification archive and reproduction code for a computable model of propagated sensation along the meridians"
+abstract: >-
+  Page-anchored transcriptions of the Chinese- and Japanese-language sources cited in a
+  computational model of propagated sensation along the meridians, each with the printed
+  page numbers and an English summary of what the source reports, together with the source
+  files themselves (the publisher PDF, or page scans for items that survive only as
+  photocopies) and the 36 scripts that regenerate every number and figure of the paper.
+authors:
+  - family-names: Wu
+    given-names: Congming
+    affiliation: "Sieffi Semiconductor Co., Ltd., Beijing, China"
+    email: "wucm@sieffi.com"
+    orcid: "https://orcid.org/0009-0008-2494-2795"
+repository-code: "https://github.com/wucm7931/meridian-psc-model"
+version: 1.0.0
+date-released: "2026-12-22"
+license: MIT

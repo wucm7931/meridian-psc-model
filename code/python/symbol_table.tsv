@@ -1,0 +1,88 @@
+symbol	pattern	meaning	alias_pattern	bad_context	allow_if_contains
+a_{h}	a_\{h\}	传递因子（占位增益，随健康度 h 变；与常数 a 不同标度）			
+\Lambda	\\Lambda(?!\^)	归一的源强度（工作点）			
+\Lambda^{*}	\\Lambda\^\{\*\}	双稳阈值			
+\sigma	\\sigma(?!\^|_)	局域补足通量（唯一拟合参数）			
+\sigma_{max}	\\sigma_\{max\}	近场峰值速率＝无逃逸上界	\\sigma\^\{max\}		
+u^{*}	u\^\{\*\}(?!_)	检测阈＝满阈增量 6.8 mM	p\^\{\*\},p\^\*		
+u^{*}_{eff}	u\^\{\*\}_\{eff\}	间质等效阈 0.4 mM			
+u_{b}	u_\{b\}(?!\})	预充基底（已充到的层级）		壁面,管壁	不是同一个量
+u_{w}	u_\{w\}	管壁面边界处的增量（相对静息）			
+u_{th}	u_\{th\}	阈的绝对位置 10.8 mM			
+D	(?<![\\A-Za-z])D(?![_\{a-zA-Z])	检测函数（式 3）		扩散,扩散系数	
+D_{eff}	D_\{eff\}	有效扩散系数 7.42e-10 m2/s	D=2\\times10\^\{-9\}		
+k	(?<![\\A-Za-z])k(?![_\{a-zA-Z])	K+ 一阶清除率 0.01 /s		电导,pS	
+\gamma	\\gamma	节段反射最大撤退深度 0.9		电导,pS,清除时标	
+g_{\mathrm{BK}}	g_\{?(\\mathrm\{)?BK\}?\}	BKCa 单通道电导 235 pS			
+\lambda	\\lambda(?!_)	扩散-清除长度 272 um	\\lambda_\{peri\}	电缆常数,空间常数	扩散长度,只指
+\lambda_{axon}	\\lambda_\{axon\}	末梢电缆空间常数 50-158 um			
+\zeta	\\zeta	半饱和比 K/u* = 0.294			
+\eta_{near}	\\eta_\{near\}	径向稀释 17			
+\eta_{retreat}	\\eta_\{retreat\}	撤退深度折因子			
+\rho	\\rho(?!_)	预充占比 ub/u*			
+\rho_{seg}	\\rho_\{seg\}	节段分量（上限 0.5）			
+\rho_{ton}	\\rho_\{ton\}	皮肤全域张力分量			
+\Delta u	\\Delta u(?!_)	满阈增量（=u*）			
+\Delta u_{b}	\\Delta u_\{b\}	补足量 u*(1-rho)			
+a	(?<![\\A-Za-z])a(?![A-Za-z_])	传递系数（式 3）		源头,源Ⅰ,源Ⅱ,源Ⅲ	源
+c	(?<![\\A-Za-z])c(?![A-Za-z_])	接力速度		源Ⅰ,源Ⅱ,源Ⅲ	
+L	(?<![\\A-Za-z])L(?![A-Za-z_])	末梢树覆盖直径＝节距 2 cm			
+d	(?<![\\A-Za-z])d(?![_A-Za-z])	撤退深度（式 1）		纤维直径	不是同一个量,只指
+d_{fib}	d_\{fib\}	纤维直径（电缆常数用）			
+t_{round}	t_\{round\}	单回合固定耗时			
+P_{max}	P_\{max\}	源峰天花板 16 mM			
+S	(?<![\\A-Za-z])S(?![_A-Za-z])	单元的感觉强度（0–1）			
+h	(?<![\\A-Za-z])h(?![_A-Za-z])	无量纲体质轴			
+p	(?<![\\A-Za-z])p(?![_A-Za-z])	源峰（式 3 的输入）			
+n	(?<![\\A-Za-z])n(?![_A-Za-z])	Hill 指数（统计样本量亦作 n，见 §12.6）			
+K	(?<![\\A-Za-z])K(?![_A-Za-z])	检测式半饱和 2.0 mM			
+d_{0}	d_\{0\}	源式半饱和深度 0.5			
+w	(?<![\\A-Za-z])w(?![_A-Za-z])	横向耦合权重（式 4）			
+\Delta	\\Delta(?!\s?u)	相邻经线／节段间距 1.9 cm			
+G	(?<![\\A-Za-z])G(?![_A-Za-z])	闭环映射 G=D∘p∘d			
+P	(?<![\\A-Za-z])P(?![_A-Za-z])	检验 P 值（统计惯例，非模型量，见 §12.6）			
+Q_{10}	Q_\{10\}	温度系数			
+\alpha_{th}	\\alpha_\{th\}	组织热扩散率 1.3e-7 m2/s			
+\alpha_{1}	\\alpha_\{1\}	肾上腺素受体亚型			
+v_{C}	(?<![A-Za-z\\])v_\{C\}	节后 C 纤维传导速度 0.78 m/s（≠接力速度 c）			
+a_{crit}	a_\{crit\}	传递系数临界值 0.8821			
+t_{central}	t_\{central\}	节段反射中枢潜伏 8-21 ms（占位）			
+S_{0}	S_\{0\}	源式半饱和强度			
+S_{seed}	S_\{seed\}	种子强度（针刺/艾灸/假激光）			
+\eta	\\eta(?!_)	泛指效率因子，具体量一律带下标（\eta_{near}／\eta_{retreat}）
+K_{0}	K_\{0\}	修正 Bessel 第二类零阶（柱对称稳态径向解）
+R_{0}	R_\{0\}	微动脉半径 10 um
+r_{bulk}	r_\{bulk\}	间质采样半径 0.30-0.51 mm
+S^{*}	S\^\{?\*\}?	不动点通称；Λ=Λ* 处 0.288（两分支见 S_-／S_+）
+S_{-}	S_\{?-\}?	兴奋吸引子分支（稳定，实线）
+S_{+}	S_\{?\+\}?	点火阈分支（不稳定，虚线）			
+S_{th}	S_\{th\}	命题 1 的阈值解
+S_{i}	S_\{?i\}?(?![A-Za-z+])	第 i 个单元的感觉强度			
+S^{min}_{seed}	S\^\{min\}_\{seed\}	能点着的最小种子
+V_{m}	V_\{m\}	膜电位
+E_{K}	E_\{K\}	K+ 平衡电位
+\beta_{1}	\\beta_\{1\}	BKCa β1 亚基
+\beta	\\beta(?!_)	求和型因子（1 = 不求和）
+\phi	\\phi(?!_)	基线细胞回收占比（占位 0.5；v12 式 (4)）
+\varepsilon_{u}	\\varepsilon_\{u\}	回收的高健康放大（占位 5；v12 式 (4)）
+\alpha_{a}	\\alpha_\{a\}	传递增益的占位常数（0.5625 s^-1）
+\delta	\\delta(?!_)	末梢-VSMC 间隙约 1 um（软化宽度另记 \delta_{soft}）
+\delta_{soft}	\\delta_\{soft\}	softplus 软化宽度（S1.15）
+f_{out}	f_\{out\}	换能膜位于近场壳外的比例（旧写 \varphi_{out}）	\\varphi_\{out\}	软化
+\tau_{0}	\\tau_\{0\}	单回合固定耗时 = t_round/2
+\tau_{m}	\\tau_\{m\}	撤退／膜时间常数 0.1-1 s
+\tau_{charge}	\\tau_\{charge\}	每域充电时标 2.34 s
+h_{sense}	h_\{sense\}	种子能点着的最低 h
+h_{low}	h_\{low\}	Λ 上穿 Λ* 的 h
+P_{eff}	P_\{eff\}	有效源峰 P_eff(h)
+a_{eff}	a_\{eff\}	有效传递系数 a_eff(h)
+u_{0}	u_\{0\}	已停用：$u$ 取相对静息的增量口径、远场 $u\to0$（正文 §12.1(c)）
+u_{seed}	u_\{seed\}	种子在局部抬到的浓度
+w^{*}	w\^\{\*\}	横向铺开的临界权重 0.689
+m_{crit}	m_\{crit\}	达阈所需的残余撤退分数
+c_{max}	c_\{max\}	速度上界 L/t_round
+c_{rep}	c_\{rep\}	文献报告的（未扣激发时间）速度
+t_{onset}	t_\{onset\}	激发时间 0.37-2.54 s
+T_{b}	T_\{b\}	阻断温度 21.16 °C
+D_{meas}	D_\{meas\}	测速时的测定距离（≠式 (3) 的检测函数 D）
+q	(?<![\\A-Za-z])q(?![_A-Za-z])	跨轮累积中每轮压掉"距阈余量"的比例（无量纲，上界 0.5）			不是清除率 k

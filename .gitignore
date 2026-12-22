@@ -1,0 +1,18 @@
+# 本地垃圾
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# 不发布的东西（POLICY）
+*.pdf
+!refs/**/source.pdf
+!refs/**/pages/*.png
+!refs/**/pages/*.jpg
+*.zip
+*.docx
+
+# 编辑器
+.vscode/
+.idea/
