@@ -1,8 +1,8 @@
 ---
 num: 76
 key: c117
-status: verified
-pages_in_source: ?
+status: abstract-only
+pages_in_source: 0
 title_zh: Microneurographicanalysisoftheeffe
 ---
 
@@ -10,8 +10,7 @@ title_zh: Microneurographicanalysisoftheeffe
 
 **Moriyama T. [Microneurographic analysis of the effects of acupuncture stimulation on sympathetic muscle nerve activity in humans: excitation followed by inhibition]. *Nihon Seirigaku Zasshi* 1987;49(12):711–721. (日文)**
 
-> **Transcription status: page-by-page visual transcription (300 dpi), checked cell by cell against the page images.**
-> Page scans of the quoted pages are in `pages/` (JPEG, 1400 px long edge). Typesetting of the 1970s–90s originals is kept, including its errors.
+> **Transcription status: PubMed abstract only.** The Japanese full text could not be obtained, so there is no page image and no cell-by-cell check for this item; what follows is the PubMed abstract (PMID 3449617), transcribed as printed. No `source.pdf` and no `pages/` accompany this entry. The same content exists as a thesis held at the National Diet Library (pid 11539839), which requires NDL personal or library transmission permission.
 
 
 ## For reviewers (English)

@@ -5,14 +5,15 @@ straight from `[135]` in the text to `refs/zh/135_CN-WSL/notes.md`. Folder names
 `<number>_<key>`, and the number is the same one used in the manuscript and in the reference list,
 so the mapping is mechanical.
 
-Of the 58 Chinese/Japanese sources cited, **58 have an archive** here, and **all 58 carry a `## For reviewers (English)` section** in their `notes.md`: the entry in English, the values this manuscript takes from the source, and what the source does and does not support. For the ten `text-layer` items those values were read off the page images, and each file says so just above its English section.
+Of the 58 Chinese/Japanese sources cited, **57 have a source file** here, and **all 58 carry a `## For reviewers (English)` section** in their `notes.md`: the entry in English, the values this manuscript takes from the source, and what the source does and does not support. For the ten `text-layer` items those values were read off the page images, and each file says so just above its English section. The one item without a source file is [76], marked `abstract-only`.
 
 - `verified` — transcribed page by page from the source and checked cell by cell. Items that have a
   publisher PDF ship it as `source.pdf`; items that exist only as photocopies of the 1979 anthology
   ship `pages/` (JPEG, 1400 px long edge).
 - `text-layer` — full text extracted from a scanned PDF's OCR layer and **not** verified; the OCR
   drops or misreads digits, so every number must be read off `source.pdf`.
-- `no archive` — listed in the reference list but no material is provided.
+- `abstract-only` — only the PubMed abstract was obtainable; no source file ships with the entry.
+- `no archive` — listed in the reference list but no material is provided (none currently).
 
 | # | key | Title (zh) | Source | Status | Pages |
 |---|---|---|---|---|---|
@@ -36,7 +37,7 @@ Of the 58 Chinese/Japanese sources cited, **58 have an archive** here, and **all
 | [53](zh/053_c367/notes.md) | c367 | 不同状态下艾灸对穴位局部细胞外钾离子浓度的影响 | 周新异, 刘娟, 吴巧凤, 等. 不同状态下艾灸对穴位局部细胞外钾离子浓度的影响. *中国针灸* 2014;34(1):61–64. | verified | 5 |
 | [54](zh/054_c381/notes.md) | c381 | 针刺、艾灸对AA模型大鼠痛阈及_足三里_穴位局部组织液中钾离子的不同 | 周新异. 针刺、艾灸对AA模型大鼠痛阈及"足三里"穴位局部组织液中钾离子的不同影响. 成都中医药大学硕士学位论文, 2014. | verified | 52 |
 | [67](zh/067_c436/notes.md) | c436 | 沿骨骼肌出现的继发性兴奋反应与“循经感传” | 朱兵, 贲卉, 徐卫东, 等. 沿骨骼肌出现的继发性兴奋反应与“循经感传”. 中国中医基础医学杂志 1999;5(7):55–58. | verified | 5 |
-| [76](zh/076_c117/notes.md) | c117 | Microneurographicanalysisoftheeffe | Moriyama T. [Microneurographic analysis of the effects of acupuncture stimulation on sympathetic muscle nerve activity in humans: excitation followed by inhibition]. *Nihon Seirigaku Zasshi* 1987;49(12):711–721. (日文) | verified | ? |
+| [76](zh/076_c117/notes.md) | c117 | Microneurographicanalysisoftheeffe | Moriyama T. [Microneurographic analysis of the effects of acupuncture stimulation on sympathetic muscle nerve activity in humans: excitation followed by inhibition]. *Nihon Seirigaku Zasshi* 1987;49(12):711–721. (日文) | abstract-only | — |
 | [78](zh/078_c446/notes.md) | c446 | 人体体表循经红外辐射轨迹形成机理的初步探讨 | 胡翔龙, 许金森, 汪培清, 许小洋, 高凌云, 吴宝华. 人体体表循经红外辐射轨迹形成机理的初步探讨. 红外与毫米波学报 2003;22(3):175-180. | verified | 8 |
 | [80](zh/080_c458/notes.md) | c458 | 沿经络出现皮肤病14例的初步观察 | 第二军医大学第二附属医院. 沿经络出现皮肤病 14 例的初步观察//人民卫生出版社. 经络敏感人——经络感传现象研究资料集. 北京: 人民卫生出版社, 1979: 286-290. | verified | 5 img |
 | [85](zh/085_CN-LXF-2013/notes.md) | CN-LXF-2013 | 小腿体被组织内营养血管链与循经感传及可见经络现象相关研究 | 楼新法, 施全, 梅劲, 蒋松鹤, 张瑞峰, 唐茂林. 小腿体被组织内营养血管链与循经感传及可见经络现象相关研究. 浙江省针灸学会2013年学术年会论文集. 2013. | verified | 6 |
