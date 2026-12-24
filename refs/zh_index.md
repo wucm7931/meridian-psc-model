@@ -5,13 +5,14 @@ straight from `[135]` in the text to `refs/zh/135_CN-WSL/notes.md`. Folder names
 `<number>_<key>`, and the number is the same one used in the manuscript and in the reference list,
 so the mapping is mechanical.
 
-Of the 58 Chinese/Japanese sources cited, **57 have a source file** here, and **all 58 carry a `## For reviewers (English)` section** in their `notes.md`: the entry in English, the values this manuscript takes from the source, and what the source does and does not support. For the ten `text-layer` items those values were read off the page images, and each file says so just above its English section. The one item without a source file is [76], marked `abstract-only`.
+Of the 58 Chinese/Japanese sources cited, **57 have a source file** here, and **all 58 carry a `## For reviewers (English)` section** in their `notes.md`: the entry in English, the values this manuscript takes from the source, and what the source does and does not support. The one item without a source file is [76], marked `abstract-only`. Ten items are marked `page-image`: their scans have an OCR layer that drops every Arabic numeral, so all ten were re-read from 300 dpi page renderings on 2026-12-24, and each of those files now carries the printed numerals and says so just above its English section.
 
 - `verified` — transcribed page by page from the source and checked cell by cell. Items that have a
   publisher PDF ship it as `source.pdf`; items that exist only as photocopies of the 1979 anthology
   ship `pages/` (JPEG, 1400 px long edge).
-- `text-layer` — full text extracted from a scanned PDF's OCR layer and **not** verified; the OCR
-  drops or misreads digits, so every number must be read off `source.pdf`.
+- `page-image` — same reading route (300 dpi rendering, read page by page), but the prose is condensed
+  rather than verbatim, because the OCR layer of that scan drops every Arabic numeral and the file had
+  to be rebuilt from the images; the numerals used by the manuscript are listed in the English section.
 - `abstract-only` — only the PubMed abstract was obtainable; no source file ships with the entry.
 - `no archive` — listed in the reference list but no material is provided (none currently).
 
@@ -67,13 +68,13 @@ Of the 58 Chinese/Japanese sources cited, **57 have a source file** here, and **
 | [140](zh/140_n79/notes.md) | n79 | 经络阻滞现象的探讨之一_经络感传的压迫阻滞 | 福建省医药研究所针麻原理研究组, 福建省人民医院针麻研究组. 经络阻滞现象的探讨（之一）——经络感传的压迫阻滞. 见: 人民卫生出版社 编. 经络敏感人——经络感传现象研究资料集. 北京: 人民卫生出版社, 1979: 102–107. | verified | 6 img |
 | [141](zh/141_c449/notes.md) | c449 | 奥美定水凝胶注射对循经低流阻通道阻断作用的初步观察 | 徐一慧, 张维波, 田宇瑛, 王瑞红, 王苓苓, 黄涛, 王广军. 奥美定水凝胶注射对循经低流阻通道阻断作用的初步观察. 生物医学工程学杂志 2009;26(4):776-779. | verified | 4 |
 | [142](zh/142_c444/notes.md) | c444 | 循经感传越过切裂口之观察 | 杨秋莉, 薛崇成, 张福琛, 杨生源, 李仕臣. 循经感传越过切裂口之观察. 中国针灸 1988;(4):41–43. | verified | 3 |
-| [144](zh/144_n80/notes.md) | n80 | 针灸25例先后天肢体缺失者残端引出幻肢及幻经络报告 | 薛崇成. 针灸25例先后天肢体缺失者残端引出幻肢及幻经络报告. 新医学 1978;9(2):63–67. | text-layer | 5 |
-| [152](zh/152_n81/notes.md) | n81 | 经络感传研究中疼痛反应客观指标的探索 | 中医研究院针灸经络研究所, 河北保定地区第四医院, 山西省稷山县人民医院. 经络感传研究中疼痛反应客观指标的探索. 针刺研究 1977;(增刊1):69. | text-layer | 1 |
-| [153](zh/153_CN-JSM/notes.md) | CN-JSM | 头针针感敏感者的体针循行性针感 | 山西省稷山县人民医院. 头针针感敏感者的体针循行性针感. 山西医药杂志 1974;(1 增刊):11–17. | text-layer | 7 |
-| [154](zh/154_CN-JSF/notes.md) | CN-JSF | 经络现象初步研究（附经络普查 60,000 人总结分析） | 焦顺发, 等. 经络现象初步研究（附经络普查 60,000 人总结分析）. 山西医药杂志 1975;(6):15–29. | text-layer | 15 |
-| [155](zh/155_CN-BIY/notes.md) | CN-BIY | 1530 例经络感传现象的调查报告 | 泌阳县人民医院经络感传科研组（胡一林 执笔）. 1530 例经络感传现象的调查报告. 河南中医学院学报 1979;(4):62–63. DOI:10.16367/j.issn.1003-5028.1979.04.020. | text-layer | 2 |
-| [156](zh/156_CN-HLJ/notes.md) | CN-HLJ | 三例经络敏感人的住院观察 | 黑龙江省祖国医药研究所. 三例经络敏感人的住院观察. 针刺研究 1977;(增刊 z1):58. | text-layer | 2 |
-| [157](zh/157_CN-HUN/notes.md) | CN-HUN | 介绍一例穴位刺激可引起睡眠的经络感传显著者 | 经络研究小组（湖南）. 介绍一例穴位刺激可引起睡眠的经络感传显著者. 内部资料, 原刊 11–15 页（1976 年观察）. | text-layer | 5 |
-| [158](zh/158_CN-YCJ/notes.md) | CN-YCJ | 针刺足少阴井穴感传远达耳廓一例报道 | 尉迟静. 针刺足少阴井穴感传远达耳廓一例报道. 上海针灸杂志 1983;(3):43. DOI:10.13460/j.issn.1005-0957.1983.03.021. | text-layer | 1 |
-| [159](zh/159_CN-FJ1977/notes.md) | CN-FJ1977 | 经络感传特征的初步观察 | 福建省医药研究所针麻原理研究组, 福建省人民医院针麻研究组, 罗源县医院针麻研究组, 等. 经络感传特征的初步观察. 针刺研究 1977;(增刊):47. DOI:10.13702/j.1000-0607.1977.z1.050. | text-layer | 1 |
-| [160](zh/160_CN-MJB/notes.md) | CN-MJB | 用同位素示踪法显示经络循行的初步研究 | 孟竟璧, 高惠合, 王佩, 等. 用同位素示踪法显示经络循行的初步研究. 针刺研究 1987;(1):77–81. DOI:10.13702/j.1000-0607.1987.01.011. | text-layer | 5 |
+| [144](zh/144_n80/notes.md) | n80 | 针灸25例先后天肢体缺失者残端引出幻肢及幻经络报告 | 薛崇成. 针灸25例先后天肢体缺失者残端引出幻肢及幻经络报告. 新医学 1978;9(2):63–67. | page-image | 5 |
+| [152](zh/152_n81/notes.md) | n81 | 经络感传研究中疼痛反应客观指标的探索 | 中医研究院针灸经络研究所, 河北保定地区第四医院, 山西省稷山县人民医院. 经络感传研究中疼痛反应客观指标的探索. 针刺研究 1977;(增刊1):69. | page-image | 1 |
+| [153](zh/153_CN-JSM/notes.md) | CN-JSM | 头针针感敏感者的体针循行性针感 | 山西省稷山县人民医院. 头针针感敏感者的体针循行性针感. 山西医药杂志 1974;(1 增刊):11–17. | page-image | 7 |
+| [154](zh/154_CN-JSF/notes.md) | CN-JSF | 经络现象初步研究（附经络普查 60,000 人总结分析） | 焦顺发, 等. 经络现象初步研究（附经络普查 60,000 人总结分析）. 山西医药杂志 1975;(6):15–29. | page-image | 15 |
+| [155](zh/155_CN-BIY/notes.md) | CN-BIY | 1530 例经络感传现象的调查报告 | 泌阳县人民医院经络感传科研组（胡一林 执笔）. 1530 例经络感传现象的调查报告. 河南中医学院学报 1979;(4):62–63. DOI:10.16367/j.issn.1003-5028.1979.04.020. | page-image | 2 |
+| [156](zh/156_CN-HLJ/notes.md) | CN-HLJ | 三例经络敏感人的住院观察 | 黑龙江省祖国医药研究所. 三例经络敏感人的住院观察. 针刺研究 1977;(增刊 z1):58. | page-image | 2 |
+| [157](zh/157_CN-HUN/notes.md) | CN-HUN | 介绍一例穴位刺激可引起睡眠的经络感传显著者 | 经络研究小组（湖南）. 介绍一例穴位刺激可引起睡眠的经络感传显著者. 内部资料, 原刊 11–15 页（1976 年观察）. | page-image | 5 |
+| [158](zh/158_CN-YCJ/notes.md) | CN-YCJ | 针刺足少阴井穴感传远达耳廓一例报道 | 尉迟静. 针刺足少阴井穴感传远达耳廓一例报道. 上海针灸杂志 1983;(3):43. DOI:10.13460/j.issn.1005-0957.1983.03.021. | page-image | 1 |
+| [159](zh/159_CN-FJ1977/notes.md) | CN-FJ1977 | 经络感传特征的初步观察 | 福建省医药研究所针麻原理研究组, 福建省人民医院针麻研究组, 罗源县医院针麻研究组, 等. 经络感传特征的初步观察. 针刺研究 1977;(增刊):47. DOI:10.13702/j.1000-0607.1977.z1.050. | page-image | 1 |
+| [160](zh/160_CN-MJB/notes.md) | CN-MJB | 用同位素示踪法显示经络循行的初步研究 | 孟竟璧, 高惠合, 王佩, 等. 用同位素示踪法显示经络循行的初步研究. 针刺研究 1987;(1):77–81. DOI:10.13702/j.1000-0607.1987.01.011. | page-image | 5 |

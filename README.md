@@ -10,7 +10,7 @@ The manuscript argues that PSC (循经感传) can be computed from a single mech
 
 1. Find the bracketed number in the manuscript, e.g. `[137]`.
 2. Open `refs/zh/137_<key>/notes.md`. The file starts with an English summary of what that paper actually reports, then the transcription with `<!-- p.N -->` markers that carry the **printed page number** of the journal.
-3. If the row is marked `verified`, the transcription was made page by page from the printed pages and checked cell by cell — a table cell can be compared with the printed table directly. The source ships in the same folder: `source.pdf` where a publisher PDF exists, `pages/` (JPEG scans) for items that survive only as photocopies of the 1979 anthology. If the row is marked `text-layer`, the numbers must be read off `source.pdf`, because the OCR text drops and misreads digits. One row, [76], is marked `abstract-only`: the full text could not be obtained at all, so only the PubMed abstract is transcribed. The number in the folder name is the same number as in the manuscript and in the reference list, so the mapping is mechanical.
+3. The row carries one of three marks. `verified` — the transcription was made page by page from the printed pages and checked cell by cell, so a table cell can be compared with the printed table directly; the source ships in the same folder (`source.pdf` where a publisher PDF exists, `pages/` JPEG scans where the item survives only as a photocopy of the 1979 anthology). `page-image` — every number in the file was read off a 300 dpi rendering of the page, because the OCR layer of that scan drops every Arabic numeral; the surrounding prose is condensed rather than verbatim, and the key numbers are also listed in the English section so they can be checked at a glance. `abstract-only` — one row, [76]: the full text could not be obtained at all, so only the PubMed abstract is transcribed. The number in the folder name is the same number as in the manuscript and in the reference list, so the mapping is mechanical.
 
 ## Status
 
@@ -18,7 +18,7 @@ The manuscript argues that PSC (循经感传) can be computed from a single mech
 |---|---|
 | Chinese and Japanese sources cited | 58 |
 | — transcribed page by page, checked cell by cell | 47 |
-| — text layer only (OCR of a scan, unverified) | 10 |
+| — numbers read off 300 dpi page images (OCR layer unusable) | 10 |
 | — abstract only (full text not obtainable) | 1 |
 | source file included (`source.pdf` or `pages/`) | 57 |
 | — as `source.pdf` | 49 |
@@ -26,14 +26,16 @@ The manuscript argues that PSC (循经感传) can be computed from a single mech
 
 Index of all of them: [`refs/zh_index.md`](refs/zh_index.md).
 
-`verified` describes the **transcription**, not the completeness of the source. All 58 entries carry
-an English section (`## For reviewers (English)`). 47 of the 58 were transcribed page by page and
-checked against the printed pages cell by cell. Ten were added on 2026-12-22 with their publisher
-PDFs and are marked `text-layer`, because those PDFs are scans whose OCR drops and misreads digits,
-so the text file is a search aid only and every number has to be read off `source.pdf`. One entry,
-a 1987 Japanese paper ([76]), is marked `abstract-only`: only the PubMed abstract could be obtained
-and no source file is included with it. No number taken from the manuscript is known to rest on a
-`text-layer` or an `abstract-only` file.
+The marks describe the **transcription**, not the completeness of the source. All 58 entries carry
+an English section (`## For reviewers (English)`) that states the numbers this manuscript takes
+from the source. 47 were transcribed page by page and checked against the printed pages cell by
+cell. The remaining ten were added on 2026-12-22 with their publisher PDFs, which turned out to be
+scans whose OCR layer drops every Arabic numeral; on 2026-12-24 all ten were re-read page by page
+from 300 dpi renderings and are now marked `page-image`, with the numerals restored in the file and
+listed in its English section. One entry, a 1987 Japanese paper ([76]), is marked `abstract-only`:
+only the PubMed abstract could be obtained and no source file is included with it. Every number
+quoted in the manuscript therefore rests either on a cell-by-cell transcription, a page-image read,
+or (for [76]) on an abstract that is quoted as an abstract.
 
 ## Why the transcriptions had to be redone
 
@@ -43,7 +45,7 @@ The first pass mixed three extraction routes, and the mixture is not cosmetic:
 - **Image OCR** — numbers survive, characters do not (`翳风`→`风穴`, `颧髎`→`颧膠`), and multi-column tables come out as one stream of cells.
 - **Manual typing** — inconsistent depth between papers.
 
-A reviewer who finds one blank where a number should be cannot tell whether the number was never printed, was lost, or was dropped by us. So the 47 core sources were read one route only: render the page at 300 dpi, read the page, write what is printed, rebuild the tables cell by cell, and record what is illegible as illegible. The ten `text-layer` files added later are labelled as such and are never the source of a number quoted in the manuscript.
+A reviewer who finds one blank where a number should be cannot tell whether the number was never printed, was lost, or was dropped by us. So the 47 core sources were read one route only: render the page at 300 dpi, read the page, write what is printed, rebuild the tables cell by cell, and record what is illegible as illegible. The ten entries first added as `text-layer` have since been through the same route — that route is what showed that their OCR layer had dropped every numeral — and they are marked `page-image` for it.
 
 ## Conventions
 
