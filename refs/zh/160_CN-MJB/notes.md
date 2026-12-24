@@ -14,6 +14,12 @@ title_zh: 用同位素示踪法显示经络循行的初步研究
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Meng Jingbi, Gao Huihe, Wang Pei et al. (Institute of Acupuncture, China Academy of TCM; Isotope Laboratory, PLA General Hospital), *Acupuncture Research* 1987;(1):77-81. Subcutaneous 99mTc-pertechnetate at acupoints of ten meridians (Pericardium, Triple Burner, Stomach, Liver, Gallbladder, Kidney, Bladder, Spleen, Ren, Dai), imaged dynamically: **107 scintigrams** showing a linear, reproducible track roughly following the classical course, **0.035-0.083 cm/s** from the imaged length and frame timing. Antimony-sulphide colloid, retained in lymphatics, gave a spot at the injection site and no track, and later filled the axillary node, so the track is not lymphatic; in one hemiplegic patient migration was markedly slowed. The authors state that only a lymphatic origin is excluded, not a vascular or neural one. — Used in S1 as the tracer anchor from a second laboratory.
+
 ---
 
 ## p01

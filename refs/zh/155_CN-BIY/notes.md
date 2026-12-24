@@ -14,6 +14,12 @@ title_zh: 1530 例经络感传现象的调查报告
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Meridian-PSC Research Group, Biyang County People's Hospital (written by Hu Yilin), *Journal of Henan College of TCM* 1979;(4):62-63. **1,530 people surveyed**, graded sensitive / fairly / slightly / not sensitive; **conduction 5-20 cm/s**, pausing at large joints and resuming under stronger stimulation. Sensitive subjects were commoner among the healthy than among the ill in this sample; two brother pairs and one mother-daughter pair were all sensitive. One case: needling Neiguan gave a numb line ascending to the ear, then dizziness, dilated pupils, and loss of pain, then touch, then hearing, all reversible on withdrawal. — Used in S1 as the population-distribution row, 5-20 cm/s.
+
 ---
 
 ## p01

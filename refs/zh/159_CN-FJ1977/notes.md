@@ -14,6 +14,12 @@ title_zh: 经络感传特征的初步观察
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Fujian Provincial Institute of Medical Research (Acupuncture-Anaesthesia Group) and collaborating hospital groups, *Acupuncture Research* 1977;(Suppl):47. **15 PSC-sensitive subjects plus 21 with marked PSC.** Conduction **about 20 cm/s** with wide individual scatter; routes followed the classical lines, better on the limbs than on trunk and head; **travel was bidirectional and, when stimulation stopped, returned to the point**; width 2-5 cm with a dense core and a looser edge; blockable by pressure, local cooling and skin stimulation; red lines and organ responses reported when a line reached its organ. Sensitivity was commoner on the three yin meridians of the hand than on the three yang. — Used in S1 as a population-distribution row, and for the explicit note of bidirectional travel and return.
+
 ---
 
 ## p01

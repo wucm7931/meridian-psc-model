@@ -14,6 +14,12 @@ title_zh: 针刺足少阴井穴感传远达耳廓一例报道
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Wei Chijing (Wuhu Municipal Hospital of TCM, Anhui), *Shanghai Journal of Acupuncture and Moxibustion* 1983;(3):43. Single case, man aged 54, PSC-sensitive: light twirling of a 0.5-cun needle at the Kidney-meridian jing-well gave **about 100 cm/s**, medium twirling **about 150 cm/s**. The sensation ran the classical route and continued onto the auricle in a detailed path, mirror-symmetric for the two sides, about 2 mm wide. The author compares with Nagahama's single case at 120 cm/s and with the ~20 cm/s usual in Chinese reports. — Used in S1 as the upper-end row with no domain length and no latency, hence only a lower bound.
+
 ---
 
 ## p01

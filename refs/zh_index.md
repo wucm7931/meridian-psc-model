@@ -1,11 +1,11 @@
-# Chinese-language sources: index
+# Chinese- and Japanese-language sources: index
 
 Each row is one cited source. `#` is the bracketed number in the manuscript, so a reviewer can go
 straight from `[135]` in the text to `refs/zh/135_CN-WSL/notes.md`. Folder names are
 `<number>_<key>`, and the number is the same one used in the manuscript and in the reference list,
 so the mapping is mechanical.
 
-Of the 58 Chinese/Japanese sources cited, **58 have an archive** here.
+Of the 58 Chinese/Japanese sources cited, **58 have an archive** here, and **all 58 carry a `## For reviewers (English)` section** in their `notes.md`: the entry in English, the values this manuscript takes from the source, and what the source does and does not support. For the ten `text-layer` items those values were read off the page images, and each file says so just above its English section.
 
 - `verified` — transcribed page by page from the source and checked cell by cell. Items that have a
   publisher PDF ship it as `source.pdf`; items that exist only as photocopies of the 1979 anthology

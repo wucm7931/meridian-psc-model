@@ -14,6 +14,12 @@ title_zh: 经络感传研究中疼痛反应客观指标的探索
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Institute of Acupuncture and Meridian Research, China Academy of TCM; Baoding Prefecture Fourth Hospital; Jishan County People's Hospital (Shanxi), *Acupuncture Research* 1977;(Suppl 1):69. Three candidate objective indices for the pain change during PSC: finger plethysmogram, skin conductance reflex, finger impedance plethysmogram. Electric pulses at jing-well Shangyang; pain stimuli at Hegu, Wenliu and Quchi and at points 2 cm lateral to them. On the skin conductance reflex there was **no significant difference between the meridian line and the lateral control line**, in sensitive and non-sensitive subjects alike; the two plethysmographic indices responded less reliably to pain. — Used in S1 as the 2 cm end of the boundary between 'no difference' and 'difference'.
+
 ---
 
 ## p01

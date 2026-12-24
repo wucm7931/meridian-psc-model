@@ -14,6 +14,12 @@ title_zh: 针灸25例先后天肢体缺失者残端引出幻肢及幻经络报�
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Xue Chongcheng (Department of Neurology and Psychiatry, Guangxi Zhuang Autonomous Region People's Hospital), *New Medicine* 1978;9(2):63-67. Needling and moxibustion at stump acupoints in 25 subjects with congenital or acquired limb loss, **35 stumps** in all. Every stump gave a phantom limb; in all but one (who declined further needling) needling also gave phantom PSC, traced along the classical course into the absent segment. Phantom limb and phantom PSC could appear together or the limb first, never PSC alone. The author reads the result as a cortical projection rather than a product of a structure outside the nervous system, and reports relief of stump and phantom-limb pain. — Used in S1 as a single report: 25 cases, 35 stumps, congenital deficiency included.
+
 ---
 
 ## p01

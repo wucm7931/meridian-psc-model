@@ -14,6 +14,12 @@ title_zh: 介绍一例穴位刺激可引起睡眠的经络感传显著者
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Meridian Research Group, Hunan, internal report 1976, pp. 11-15. Single case: a woman in whom filiform needling, low-frequency pulses or a pressure rod produced not only conducted sensation but, once it reached chest, neck or head, **involuntary sleep**. Four admissions over two years; sleep followed a high proportion of acupoint trials and a much lower proportion of non-acupoint trials. **Conduction 0.047-0.180 cm/s.** Cuff pressure slowed but did not block either the conduction or the sleep; EEG during short trials was fast-wave dominant with occasional slow waves, unlike her ordinary sleep; an attack of biliary-type colic was relieved by the needling that induced sleep. — Used in S1 as the slow-end boundary row.
+
 ---
 
 ## p01

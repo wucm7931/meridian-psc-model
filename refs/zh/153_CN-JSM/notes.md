@@ -14,6 +14,12 @@ title_zh: 头针针感敏感者的体针循行性针感
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Jishan County People's Hospital, Shanxi, *Shanxi Medical Journal* 1974;(1 Suppl):11-17. **12 patients** who were scalp-acupuncture PSC-sensitive, all with brain-derived disease (post-stroke hemiplegia, brain or spinal cord injury, toxic myelitis), were needled on the body. Conducted sensation ran proximally, up to several parallel lines per limb that did not fuse, turned at rounded angles, and ran in both directions from Ren and Du points; width followed the area of the stimulus (match-head to finger-breadth). Five minutes of sustained pressure at Neiguan produced a band of reduced pain sensitivity along the line; in a root-type peripheral sensory loss area no conducted sensation could be elicited. — Used in S1 as the 12-case row: **2.2-45 cm/s, mean 9.0**, cuff-timed.
+
 ---
 
 ## p01

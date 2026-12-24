@@ -14,6 +14,12 @@ title_zh: 三例经络敏感人的住院观察
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Provincial Institute of Traditional Chinese Medicine, Heilongjiang, *Acupuncture Research* 1977;(Suppl z1):58. Three PSC-sensitive patients under inpatient observation (retrobulbar optic neuritis, allergic colitis, neurosis). Sensation followed the classical route on the limbs and deviated on trunk and face; 'qi reaching the lesion', latent crossing and flow from one meridian into another were recorded (one Ren point conducted the whole Ren and Du). **Speed: needling 30-66 cm/s, low-frequency electric pulse 8-25 cm/s** — the same subjects, different methods. Cuff pressure or freezing blocked conduction, while in one case local pressure and procaine failed to block but greatly slowed it. Along-meridian red lines appeared four times; in one patient needling raised urine volume and urinary cAMP, peaking in the second hour. — Used in S1 as the method-difference row.
+
 ---
 
 ## p01

@@ -14,6 +14,12 @@ title_zh: 经络现象初步研究（附经络普查 60,000 人总结分析）
 > The PDF is a scan whose OCR layer drops or misreads digits;
 > read every number off `source.pdf`, not off this file.
 
+## For reviewers (English)
+
+*Numbers below were read off the page images, not off the OCR layer; check any value against `source.pdf`.*
+
+Jiao Shunfa et al., *Shanxi Medical Journal* 1975;(6):15-29. County-wide survey in Jishan: **60,000 people screened, 3,120 with conducted sensation (5.2%)**; 2,100 analysed in detail, 93 with speeds. Match-head pressure at 12 points round the Neiguan level and 12 round Sanyinjiao; sensitivity required one line passing elbow or knee. **Fastest 72 cm/s, slowest 1, most between 10 and 20; eight subjects at or above 40.** Ten qualities of sensation (numbness-dragging commonest), width proportional to stimulus area, bidirectional travel, conduction blockable by tourniquet or procaine. — Used in S1 as the largest single survey and the upper end of the population distribution.
+
 ---
 
 ## p01
